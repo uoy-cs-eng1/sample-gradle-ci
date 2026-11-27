@@ -12,6 +12,9 @@ public class TriangleTest {
 
   private Triangle triangle;
 
+  /**
+   * Creates a fresh Triangle object before each test.
+   */
   @BeforeEach
   public void setup() {
     // Given a Triangle object...

@@ -1,7 +1,7 @@
 package uk.ac.york.eng1.triangle;
 
 /**
- * Utility methods for triangles. 
+ * Utility methods for triangles.
  */
 public class Triangle {
 
